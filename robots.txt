@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madlen-lubera.co.il/sitemap.xml
